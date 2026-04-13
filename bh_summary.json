@@ -1,0 +1,1 @@
+{"precision": 0.1667, "recall": 0.2, "f1": 0.1818, "total_risk": 13887.0, "tp": 7, "fp": 35, "fn": 28, "tn": 4250, "n_anomalous_hours": 35, "n_detected": 42}
